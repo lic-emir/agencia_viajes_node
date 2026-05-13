@@ -1,0 +1,29 @@
+extends ./layout/index
+
+block slider
+  .slider
+    h1 Rio de Janeiro
+    em aventura
+
+block contenido
+  main.container.mt-5
+    h2.text-center.mb-5 Sobre Nosotros
+    .row.mb-5
+      .col-md-6
+        p Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae, quis voluptatum doloribus quam officia omnis explicabo. Facilis eius officia amet tempora porro labore, culpa sequi nulla? Dolore voluptatem totam obcaecati.
+        p Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur error reprehenderit dolorem neque facilis! Error vero alias veniam in tempora dolorum quos nisi veritatis rem nam, voluptas minus, quibusdam officiis.
+      .col-md-6
+        img(src="/img/inicio_nosotros.jpg", alt="imagen nosotros" class="img-fluid")
+    include ./layout/bloque_viajes
+  .descuento 
+    .container 
+      .row 
+        .col-md-6
+          .contenido
+            h3 5% de descuento
+            p.titulo Viaje a Canada 
+            p.fecha 12/05/2026 - 31/05/2026
+            p.precio $2500 USD
+  .container 
+    h2.mt-5.text-center Testimoniales
+    include ./layout/bloque_testimoniales
